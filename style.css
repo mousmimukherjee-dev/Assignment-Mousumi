@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  background-image: url("../Images/header-image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: auto;
+}
+
+.header {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+button {
+  text-decoration: none;
+  background-color: transparent;
+  border: none;
+  padding: 0.8rem;
+  margin: 0 1rem;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.home {
+  color: red;
+  text-shadow: 0 10px 10px rgba(0, 0, 0, 0.6);
+}
+
+.Landing {
+  color: green;
+  text-shadow: 0 10px 10px rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+  animation: opacity 2s linear 1s infinite;
+  padding: 1rem;
+}
+
+@keyframes opacity {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 100px;
+  }
+}
+
+.main {
+  flex: 1;
+}
+
+.main img {
+  width: 100%;
+}
+
+.footer {
+  padding: 1.5rem;
+}
+
+img {
+  width: 6rem;
+  height: auto;
+}
+
+.more_content {
+  padding: 1rem;
+}
+
+.content {
+  margin-top: 1rem;
+  color: white;
+}
+
+.content h1 {
+  margin-top: 2px;
+  font-size: 1.5rem;
+  text-align: center;
+  color: white;
+}
+
+.content_h2 {
+  font-size: 1rem;
+}
+
+.content_para {
+  text-align: center;
+}
+
+.email {
+  width: 10px;
+}
+.content_opt {
+  display: flex;
+  flex-direction: wrap;
+  width: 100%;
+}
+
+.movie_opt {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  text-align: center;
+  width: 100%;
+}
+
+.movie_opt img {
+  width: 13rem;
+  border: 1px solid transparent;
+  border-radius: 50%;
+}
+
+.feature_1 {
+  flex: 23%;
+  padding: 1rem;
+}
+
+.feature_1:hover {
+  scale: 0.9;
+  transition: all 300ms ease;
+}
+
+.content_h2 {
+  padding: 1rem;
+  color: white;
+  font-weight: bold;
+}
+
+.content_btn {
+  color: white;
+  background-color: red;
+  border-radius: 8px;
+}
+
+.footer p {
+  text-align: center;
+  color: white;
+  font-weight: 500;
+  text-shadow: 0 10 10 rgba(255, 255, 255, 0.3);
+}
+
+@media only screen and (max-width: 375px) {
+  body {
+    background-size: cover;
+  }
+
+  .navbar {
+    display: flex;
+  }
+}
